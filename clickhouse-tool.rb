@@ -3,8 +3,8 @@ class ClickhouseTool < Formula
 
   desc "ClickHouse query and administration CLI tool for the OTel logs/metrics pilot"
   homepage "https://github.com/vladistan/clickhouse-tool"
-  url "https://files.pythonhosted.org/packages/13/21/9abdf767edfff2cc15ad72289bf2ef56a60219fb6066ca21c1e82c0792eb/clickhouse_tool-0.4.0.tar.gz"
-  sha256 "4691aa0f10cf382df3293ab41148d8d6a53d27a4ea6e3f697f45d234f23d2798"
+  url "https://files.pythonhosted.org/packages/86/c7/d43ca2d15bae9b3dd3492e4f4f377f12e64ccd7dcd9d05506161d621545e/clickhouse_tool-0.4.1.tar.gz"
+  sha256 "c5af4be0490ffdd8f8dbc6d587acbcc19273b181509dee9bb70d42e22b0afb1c"
   license "MIT"
 
   depends_on "pydantic"
